@@ -5,7 +5,7 @@
 The workflow of what would happen is :
 - The graph is read from the input file by a `Reader` object. It would have subclasses with specific read implementations like `MetisReader`, `GMLReader` etc.
 - The graph would be stored as a `Graph` object in memory(can we do anything else, because large graphs would be **very** RAM heavy)
-- A `Writer` object would generate the output file from the `Graph` object. Like the `Reader` object, there would be implementations like `MetisWriter`, 'SnapWriter` etc.
+- A `Writer` object would generate the output file from the `Graph` object. Like the `Reader` object, there would be implementations like `MetisWriter`, `SnapWriter` etc.
 
 
 ##Notes
